@@ -171,10 +171,10 @@ export default function VideoSection() {
           <div className="flex items-center gap-4 mt-3">
             <div className="crosshair opacity-40" />
             <p className="corner-annotation">
-              4K / AI RENDERED / PROD: THOUSAND DREAMS / 2025
+              21:9 / AI RENDERED / PROD: THOUSAND DREAMS / 2026
             </p>
             <div className="flex-1 h-px bg-yellow-fiat/20" />
-            <p className="corner-annotation">VIMEO:1171074776</p>
+            <p className="corner-annotation">ID:1171074776</p>
           </div>
         </div>
 
