@@ -1,0 +1,3 @@
+# Drop your Fiat Grande Panda images here.
+# Expected filenames: image_001.jpg through image_006.jpg
+# They will be served at: /fiat_grande_panda/image_001.jpg etc.
